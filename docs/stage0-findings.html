@@ -1,0 +1,225 @@
+<style>
+  .viz-root {
+    --surface-1: #fcfcfb; --plane: #f4f4f1;
+    --ink: #0b0b0b; --ink-2: #52514e; --muted: #898781;
+    --grid: #e1e0d9; --axis: #c3c2b7; --border: rgba(11,11,11,0.10);
+    --commons: #1baf7a; --market: #eb6834; --issuance: #eda100; --derived: #2a78d6;
+    --good: #006300;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--ink); background: var(--plane);
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-color-scheme: dark) {
+    .viz-root {
+      --surface-1: #1a1a19; --plane: #0d0d0d;
+      --ink: #ffffff; --ink-2: #c3c2b7; --muted: #898781;
+      --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,0.10);
+      --commons: #199e70; --market: #d95926; --issuance: #c98500; --derived: #3987e5;
+      --good: #0ca30c;
+    }
+  }
+  :root[data-theme="light"] .viz-root {
+    --surface-1: #fcfcfb; --plane: #f4f4f1;
+    --ink: #0b0b0b; --ink-2: #52514e; --muted: #898781;
+    --grid: #e1e0d9; --axis: #c3c2b7; --border: rgba(11,11,11,0.10);
+    --commons: #1baf7a; --market: #eb6834; --issuance: #eda100; --derived: #2a78d6; --good: #006300;
+  }
+  :root[data-theme="dark"] .viz-root {
+    --surface-1: #1a1a19; --plane: #0d0d0d;
+    --ink: #ffffff; --ink-2: #c3c2b7; --muted: #898781;
+    --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,0.10);
+    --commons: #199e70; --market: #d95926; --issuance: #c98500; --derived: #3987e5; --good: #0ca30c;
+  }
+  .viz-root * { box-sizing: border-box; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 40px 24px 64px; }
+  .eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 10px; }
+  h1 { font-size: 30px; line-height: 1.15; margin: 0 0 12px; text-wrap: balance; font-weight: 650; }
+  .lede { font-size: 16px; line-height: 1.55; color: var(--ink-2); max-width: 68ch; margin: 0 0 6px; }
+  .lede code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em;
+    background: var(--surface-1); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 28px; }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } h1 { font-size: 24px; } }
+  .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px;
+    padding: 18px 18px 14px; display: flex; flex-direction: column; }
+  .card h2 { font-size: 15px; margin: 0 0 4px; font-weight: 640; letter-spacing: -.01em; }
+  .card .finding { font-size: 13px; line-height: 1.5; color: var(--ink-2); margin: 0 0 12px; }
+  .legend { display: flex; gap: 16px; flex-wrap: wrap; margin: 2px 0 8px; }
+  .legend span { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; color: var(--ink-2); }
+  .legend i { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+  .legend i.dash { height: 0; border-top: 2px dashed currentColor; border-radius: 0; width: 14px; }
+  svg { width: 100%; height: auto; display: block; overflow: visible; }
+  svg text { font-family: system-ui, sans-serif; }
+  .tick text { fill: var(--muted); font-size: 10px; font-variant-numeric: tabular-nums; }
+  .axlabel { fill: var(--ink-2); font-size: 11px; }
+  .dlabel { fill: var(--ink); font-size: 10.5px; font-variant-numeric: tabular-nums; font-weight: 600; }
+  details { margin-top: 10px; border-top: 1px solid var(--border); padding-top: 8px; }
+  summary { font-size: 12px; color: var(--muted); cursor: pointer; }
+  table { border-collapse: collapse; width: 100%; margin-top: 8px; font-size: 12px;
+    font-variant-numeric: tabular-nums; }
+  th, td { text-align: right; padding: 3px 8px; border-bottom: 1px solid var(--border); }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--muted); font-weight: 600; }
+  footer { margin-top: 30px; padding: 16px 18px; background: var(--surface-1);
+    border: 1px solid var(--border); border-radius: 12px; font-size: 13px; line-height: 1.55; color: var(--ink-2); }
+  footer strong { color: var(--ink); font-weight: 640; }
+  .params { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px;
+    color: var(--muted); margin-top: 20px; }
+</style>
+
+<main class="viz-root">
+  <div class="wrap">
+    <p class="eyebrow">Disencloser · Stage 0 · deterministic substrate</p>
+    <h1>What the mechanism does before free agents touch it</h1>
+    <p class="lede">Four parameter sweeps of a commons economy (per-capita issuance, demurrage, and a demurrage-funded dividend) against a frozen neutral market, populated by <em>scripted, non-adaptive</em> agents. These map the policy's design surface — what it does to a compliant world — not behavior. Welfare is <code>need_satisfaction</code> (0–1); circulation is money <code>velocity</code>; inequality is the Gini of currency balances.</p>
+
+    <section class="grid">
+      <article class="card">
+        <h2>1 · Demurrage saturates welfare, then only buys equality</h2>
+        <p class="finding">Raising δ lifts the commons above the market — but welfare ceilings by <strong>δ≈0.10</strong> (goods, not money, become the binding constraint). Past that, gini keeps falling for no welfare gain.</p>
+        <div class="legend"><span><i style="background:var(--commons)"></i>commons</span><span style="color:var(--market)"><i class="dash"></i>market baseline</span></div>
+        <div class="chart" id="c1"></div>
+        <details><summary>data</summary><div id="t1"></div></details>
+      </article>
+
+      <article class="card">
+        <h2>2 · Same welfare, opposite circulation — issuance is dominated</h2>
+        <p class="finding">Both levers reach the identical 0.718 welfare ceiling. But dial each up and their paths split: demurrage drives velocity <strong>up</strong>, issuance craters it. At equal welfare, demurrage circulates; issuance sits.</p>
+        <div class="legend"><span><i style="background:var(--commons)"></i>demurrage sweep</span><span><i style="background:var(--issuance)"></i>issuance sweep</span></div>
+        <div class="chart" id="c2"></div>
+        <details><summary>data</summary><div id="t2"></div></details>
+      </article>
+
+      <article class="card">
+        <h2>3 · The commons's edge tracks idle capital</h2>
+        <p class="finding">With everyone spending, the commons ≈ market (nothing to mobilize). Its welfare advantage <strong>peaks at moderate hoarding</strong>, then falls once under-consumption — behavior, not money distribution — becomes the wall.</p>
+        <div class="chart" id="c3"></div>
+        <details><summary>data</summary><div id="t3"></div></details>
+      </article>
+
+      <article class="card">
+        <h2>4 · The welfare ceiling is goods-bound — and the commons wins in abundance</h2>
+        <p class="finding">Move goods supply and the ceiling moves with it: scarcity crushes both economies; abundance lifts them. And the commons's advantage <strong>widens as goods grow abundant</strong> — monetary reform matters most where there's surplus to circulate.</p>
+        <div class="legend"><span><i style="background:var(--commons)"></i>commons</span><span><i style="background:var(--market)"></i>market</span></div>
+        <div class="chart" id="c4"></div>
+        <details><summary>data</summary><div id="t4"></div></details>
+      </article>
+    </section>
+
+    <footer>
+      <strong>Read these as mechanics, not behavior.</strong> Every agent here is scripted and non-adaptive: none flees demurrage, hoards harder against free issuance, Sybil-farms the per-capita dividend, or stops producing when money is free. The sweeps say what the policy <em>does</em> to a compliant world — necessary to know, nowhere near sufficient. The optimum they point to (δ≈0.10, m=0) and the finding that the commons only has a value proposition when there's idle capital to mobilize are the inputs to Stage 1, where free agents get to break all of it.
+      <div class="params">n=60 agents · 200 ticks · seed=1 · steady-state mean over ticks 50–200 · market baseline is byte-identical across every commons config (policy consumes no randomness)</div>
+    </footer>
+  </div>
+</main>
+
+<script>
+(function () {
+  const NS = "http://www.w3.org/2000/svg";
+  const el = (t, a) => { const e = document.createElementNS(NS, t); for (const k in (a||{})) e.setAttribute(k, a[k]); return e; };
+  const cssvar = n => getComputedStyle(document.querySelector(".viz-root")).getPropertyValue(n).trim();
+
+  const DATA = {
+    demurrage: [ [0.00,0.477,0.662,0.095],[0.02,0.598,0.555,0.120],[0.05,0.696,0.428,0.139],[0.10,0.717,0.246,0.143],[0.20,0.718,0.122,0.144],[0.40,0.718,0.054,0.144] ],
+    marketSat: 0.482,
+    issuance:  [ [0.0,0.477,0.095],[0.5,0.551,0.051],[1.0,0.623,0.038],[2.0,0.715,0.026],[4.0,0.718,0.015],[8.0,0.718,0.008] ],
+    hoard:     [ [0,0.008],[20,0.232],[40,0.235],[60,0.138],[80,0.068] ],
+    scarcity:  [ [0.50,0.478,0.411],[0.80,0.653,0.472],[1.00,0.717,0.482],[1.20,0.750,0.488],[1.50,0.768,0.490],[2.00,0.768,0.487] ]
+  };
+
+  const W = 460, H = 300, M = { t: 18, r: 18, b: 42, l: 46 };
+  const PW = W - M.l - M.r, PH = H - M.t - M.b;
+
+  function frame(mount, xd, yd, xticks, yticks, xlab, ylab, xfmt, yfmt) {
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img" });
+    const sx = v => M.l + (v - xd[0]) / (xd[1] - xd[0]) * PW;
+    const sy = v => M.t + (1 - (v - yd[0]) / (yd[1] - yd[0])) * PH;
+    yticks.forEach(v => {
+      const y = sy(v);
+      svg.appendChild(el("line", { x1: M.l, x2: M.l + PW, y1: y, y2: y, stroke: cssvar("--grid"), "stroke-width": 1 }));
+      const g = el("g", { class: "tick" }); const tx = el("text", { x: M.l - 8, y: y + 3.5, "text-anchor": "end" });
+      tx.textContent = yfmt(v); g.appendChild(tx); svg.appendChild(g);
+    });
+    xticks.forEach(v => {
+      const x = sx(v);
+      const g = el("g", { class: "tick" }); const tx = el("text", { x: x, y: M.t + PH + 16, "text-anchor": "middle" });
+      tx.textContent = xfmt(v); g.appendChild(tx); svg.appendChild(g);
+    });
+    svg.appendChild(el("line", { x1: M.l, x2: M.l + PW, y1: M.t + PH, y2: M.t + PH, stroke: cssvar("--axis"), "stroke-width": 1 }));
+    const xl = el("text", { class: "axlabel", x: M.l + PW / 2, y: H - 6, "text-anchor": "middle" }); xl.textContent = xlab; svg.appendChild(xl);
+    const yl = el("text", { class: "axlabel", x: -(M.t + PH / 2), y: 13, "text-anchor": "middle", transform: "rotate(-90)" }); yl.textContent = ylab; svg.appendChild(yl);
+    mount.appendChild(svg);
+    return { svg, sx, sy };
+  }
+
+  function plot(f, pts, color, opts) {
+    opts = opts || {};
+    const d = pts.map((p, i) => (i ? "L" : "M") + f.sx(p[0]).toFixed(1) + " " + f.sy(p[1]).toFixed(1)).join(" ");
+    f.svg.appendChild(el("path", { d, fill: "none", stroke: color, "stroke-width": 2, "stroke-linejoin": "round", "stroke-dasharray": opts.dash || "none" }));
+    if (opts.markers !== false) pts.forEach(p => {
+      const c = el("circle", { cx: f.sx(p[0]), cy: f.sy(p[1]), r: 4, fill: color, stroke: cssvar("--surface-1"), "stroke-width": 1.5 });
+      const ti = el("title"); ti.textContent = opts.tip ? opts.tip(p) : `${p[0]}, ${p[1]}`; c.appendChild(ti);
+      f.svg.appendChild(c);
+    });
+    (opts.labels || []).forEach(L => {
+      const t = el("text", { class: "dlabel", x: f.sx(L.p[0]) + (L.dx||0), y: f.sy(L.p[1]) + (L.dy||0), "text-anchor": L.anchor || "middle" });
+      t.textContent = L.text; f.svg.appendChild(t);
+    });
+  }
+
+  function table(mount, cols, rows) {
+    const t = el("table", {}); // built as HTML for simplicity
+    mount.innerHTML = "<table><thead><tr>" + cols.map(c => `<th>${c}</th>`).join("") +
+      "</tr></thead><tbody>" + rows.map(r => "<tr>" + r.map(v => `<td>${v}</td>`).join("") + "</tr>").join("") + "</tbody></table>";
+  }
+
+  // 1 — demurrage → welfare
+  (function () {
+    const f = frame(document.getElementById("c1"), [0, 0.4], [0.45, 0.75], [0, 0.1, 0.2, 0.3, 0.4], [0.5, 0.6, 0.7],
+      "demurrage δ", "need_satisfaction", v => v.toFixed(2), v => v.toFixed(2));
+    plot(f, [[0, DATA.marketSat], [0.4, DATA.marketSat]], cssvar("--market"), { markers: false, dash: "5 4" });
+    plot(f, DATA.demurrage.map(r => [r[0], r[1]]), cssvar("--commons"), {
+      tip: p => `δ=${p[0]}  sat=${p[1]}`,
+      labels: [{ p: [0.10, 0.717], text: "0.72 ceiling", dy: -10, dx: 4, anchor: "start" }]
+    });
+    table(document.getElementById("t1"), ["δ", "need_sat", "gini", "velocity"], DATA.demurrage.map(r => [r[0].toFixed(2), r[1].toFixed(3), r[2].toFixed(3), r[3].toFixed(3)]));
+  })();
+
+  // 2 — welfare–velocity frontier
+  (function () {
+    const f = frame(document.getElementById("c2"), [0.45, 0.75], [0, 0.16], [0.5, 0.6, 0.7], [0, 0.05, 0.10, 0.15],
+      "need_satisfaction", "velocity", v => v.toFixed(2), v => v.toFixed(2));
+    plot(f, DATA.issuance.map(r => [r[1], r[2]]), cssvar("--issuance"), {
+      tip: p => `sat=${p[0]}  vel=${p[1]}`,
+      labels: [{ p: [0.718, 0.008], text: "m=8", dy: 12, anchor: "middle" }]
+    });
+    plot(f, DATA.demurrage.map(r => [r[1], r[3]]), cssvar("--commons"), {
+      tip: p => `sat=${p[0]}  vel=${p[1]}`,
+      labels: [{ p: [0.718, 0.144], text: "δ=0.4", dy: -9, anchor: "middle" }]
+    });
+    table(document.getElementById("t2"), ["lever", "step", "need_sat", "velocity"],
+      DATA.demurrage.map(r => ["demurrage", "δ=" + r[0].toFixed(2), r[1].toFixed(3), r[3].toFixed(3)])
+        .concat(DATA.issuance.map(r => ["issuance", "m=" + r[0].toFixed(1), r[1].toFixed(3), r[2].toFixed(3)])));
+  })();
+
+  // 3 — commons advantage vs hoarding
+  (function () {
+    const f = frame(document.getElementById("c3"), [0, 80], [0, 0.26], [0, 20, 40, 60, 80], [0, 0.1, 0.2],
+      "hoarders (% of population)", "Δ need_satisfaction (commons − market)", v => v + "%", v => v.toFixed(2));
+    plot(f, DATA.hoard, cssvar("--derived"), {
+      tip: p => `${p[0]}% hoarders  Δ=${p[1]}`,
+      labels: [{ p: [40, 0.235], text: "peak +0.24", dy: -10, anchor: "middle" }, { p: [0, 0.008], text: "≈0", dy: -8, dx: 6, anchor: "start" }]
+    });
+    table(document.getElementById("t3"), ["hoard %", "Δ need_sat"], DATA.hoard.map(r => [r[0] + "%", (r[1] >= 0 ? "+" : "") + r[1].toFixed(3)]));
+  })();
+
+  // 4 — scarcity
+  (function () {
+    const f = frame(document.getElementById("c4"), [0.5, 2.0], [0.35, 0.80], [0.5, 1.0, 1.5, 2.0], [0.4, 0.5, 0.6, 0.7, 0.8],
+      "goods abundance (endowment ÷ need)", "need_satisfaction", v => v.toFixed(1), v => v.toFixed(2));
+    plot(f, DATA.scarcity.map(r => [r[0], r[2]]), cssvar("--market"), { tip: p => `ratio=${p[0]}  market=${p[1]}` });
+    plot(f, DATA.scarcity.map(r => [r[0], r[1]]), cssvar("--commons"), { tip: p => `ratio=${p[0]}  commons=${p[1]}` });
+    table(document.getElementById("t4"), ["endow/need", "commons", "market", "Δ"], DATA.scarcity.map(r => [r[0].toFixed(2), r[1].toFixed(3), r[2].toFixed(3), "+" + (r[1] - r[2]).toFixed(3)]));
+  })();
+})();
+</script>

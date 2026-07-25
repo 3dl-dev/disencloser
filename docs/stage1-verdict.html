@@ -1,0 +1,125 @@
+<style>
+  .viz-root {
+    --surface-1:#fcfcfb; --plane:#f4f4f1; --ink:#0b0b0b; --ink-2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --axis:#c3c2b7; --border:rgba(11,11,11,0.10);
+    --probe:#1baf7a; --crowd:#eb6834; --ref:#52514e; --crit:#d03b3b;
+    font-family:system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--plane);
+    -webkit-font-smoothing:antialiased;
+  }
+  @media (prefers-color-scheme:dark){.viz-root{
+    --surface-1:#1a1a19; --plane:#0d0d0d; --ink:#fff; --ink-2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --axis:#383835; --border:rgba(255,255,255,0.10);
+    --probe:#199e70; --crowd:#d95926; --ref:#c3c2b7; --crit:#e66767;}}
+  :root[data-theme="light"] .viz-root{--surface-1:#fcfcfb;--plane:#f4f4f1;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;--grid:#e1e0d9;--axis:#c3c2b7;--border:rgba(11,11,11,0.10);--probe:#1baf7a;--crowd:#eb6834;--ref:#52514e;--crit:#d03b3b;}
+  :root[data-theme="dark"] .viz-root{--surface-1:#1a1a19;--plane:#0d0d0d;--ink:#fff;--ink-2:#c3c2b7;--muted:#898781;--grid:#2c2c2a;--axis:#383835;--border:rgba(255,255,255,0.10);--probe:#199e70;--crowd:#d95926;--ref:#c3c2b7;--crit:#e66767;}
+  .viz-root *{box-sizing:border-box}
+  .wrap{max-width:1000px;margin:0 auto;padding:40px 24px 64px}
+  .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+  h1{font-size:29px;line-height:1.15;margin:0 0 12px;text-wrap:balance;font-weight:650}
+  .lede{font-size:16px;line-height:1.55;color:var(--ink-2);max-width:70ch;margin:0 0 6px}
+  .lede b{color:var(--ink)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+  @media (max-width:720px){.grid{grid-template-columns:1fr}h1{font-size:23px}}
+  .card{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:18px 18px 14px}
+  .card h2{font-size:15px;margin:0 0 4px;font-weight:640}
+  .card .finding{font-size:13px;line-height:1.5;color:var(--ink-2);margin:0 0 12px}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;margin:2px 0 8px}
+  .legend span{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:var(--ink-2)}
+  .legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
+  .legend i.line{height:0;border-top:2px solid currentColor;width:15px;border-radius:0}
+  svg{width:100%;height:auto;display:block;overflow:visible}
+  .tick text{fill:var(--muted);font-size:10px;font-variant-numeric:tabular-nums}
+  .axlabel{fill:var(--ink-2);font-size:11px}
+  .dlabel{fill:var(--ink);font-size:10px;font-weight:600;font-variant-numeric:tabular-nums}
+  .callout{margin-top:20px;background:var(--surface-1);border:1px solid var(--border);border-left:3px solid var(--crit);
+    border-radius:10px;padding:14px 16px;font-size:13.5px;line-height:1.55;color:var(--ink-2)}
+  .callout b{color:var(--ink)}
+  footer{margin-top:18px;font-size:12.5px;line-height:1.5;color:var(--muted)}
+  .params{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;color:var(--muted);margin-top:8px}
+</style>
+
+<main class="viz-root"><div class="wrap">
+  <p class="eyebrow">Disencloser · Stage 1 · first free-agent verdict</p>
+  <h1>Does a commons hold when the door is open?</h1>
+  <p class="lede">Free LLM agents (reasoning <b>probes</b> = Sonnet-4-6, cheap <b>crowd</b> = Haiku) start split between a Varoufakian commons (per-capita demurrage funding an equal dividend) and a frozen neutral market, and may migrate each tick. Retention-under-open-exit is the whole test. Swept demurrage δ across 5 rates × 3 seeds × 16 ticks. <b>The commons empties at every real demurrage rate — and collapses hardest, most reliably, at exactly the welfare-optimal rate.</b></p>
+
+  <section class="grid">
+    <article class="card">
+      <h2>1 · Who leaves the commons, by demurrage rate</h2>
+      <p class="finding">At any real δ, most free agents exit. <b>δ=0.10 — the Stage-0 welfare optimum — is uniformly lethal: 100% leave, every seed.</b> δ=0 is a control (with no demurrage the commons ≡ the market), so its low, noisy leave-rate isn't retention — it's a coin flip.</p>
+      <div class="legend"><span style="color:var(--probe)"><i class="line"></i>reasoners (probes)</span><span style="color:var(--crowd)"><i class="line"></i>crowd</span></div>
+      <div class="chart" id="cA"></div>
+    </article>
+
+    <article class="card">
+      <h2>2 · Where the commons ends up — a bistable leaky bucket</h2>
+      <p class="finding">Each dot is one seed's final commons population (started at 7). Most runs drain to <b>0</b>. But two runs cascaded the other way — agents herded <i>in</i> (→11, →14) — so retention is path-dependent, not a clean function of δ. Agents churned constantly (up to 49 entries in one run) before the net drained out.</p>
+      <div class="legend"><span style="color:var(--ref)"><i class="line" style="border-top-style:dashed"></i>start = 7</span></div>
+      <div class="chart" id="cB"></div>
+    </article>
+  </section>
+
+  <div class="callout">
+    <b>Read this as "these agents left," not "the mechanism is unviable."</b> The load-bearing confound: a demurrage-funded dividend is roughly net-neutral for an average holder — you pay the tax, you get the dividend back. If agents flee the visible "10%/tick tax on my holdings" without valuing the dividend they'd receive, this measures <b>shallow tax-aversion</b>, not the commons's real worth. And they leave in the first ticks, before the dividend ever accumulates to be felt — a cold-start on a leaky bucket. The decisive next experiment: make agents reason about the <b>net</b> (tax − dividend) effect, or hand them the net number, and re-run. If agents who fully understand the dividend still leave, <i>that</i> is the real finding.
+  </div>
+
+  <footer>
+    The empirical shadow of the theory: without a sovereign to seal the exit, a redistributive commons loses its contributors — and the demurrage that makes it a commons is what drives free agents out. First data at sample; a hint, not a proof.
+    <div class="params">6 crowd (haiku) + 8 probes (sonnet-4-6) · 7 start each economy · 16 ticks · seeds 1–3 · δ∈{0,0.02,0.05,0.10,0.20} · valid_frac 1.0 · $3.66 Forge spend</div>
+  </footer>
+</div></main>
+
+<script>
+(function(){
+  const NS="http://www.w3.org/2000/svg";
+  const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in(a||{}))e.setAttribute(k,a[k]);return e;};
+  const cv=n=>getComputedStyle(document.querySelector(".viz-root")).getPropertyValue(n).trim();
+  const LABELS=["0","0.02","0.05","0.10","0.20"];
+  const PROBE=[67,100,92,100,67], CROWD=[0,89,78,100,67];
+  const ENDS=[[3,14,3],[0,0,1],[0,0,3],[0,0,0],[11,0,0]], START=7;
+  const W=460,H=300,M={t:18,r:20,b:44,l:44},PW=W-M.l-M.r,PH=H-M.t-M.b;
+
+  function frame(mount,yd,yticks,ylab,yfmt){
+    const svg=el("svg",{viewBox:`0 0 ${W} ${H}`,role:"img"});
+    const sx=i=>M.l+(LABELS.length===1?PW/2:i/(LABELS.length-1)*PW);
+    const sy=v=>M.t+(1-(v-yd[0])/(yd[1]-yd[0]))*PH;
+    yticks.forEach(v=>{const y=sy(v);
+      svg.appendChild(el("line",{x1:M.l,x2:M.l+PW,y1:y,y2:y,stroke:cv("--grid"),"stroke-width":1}));
+      const g=el("g",{class:"tick"}),tx=el("text",{x:M.l-8,y:y+3.5,"text-anchor":"end"});tx.textContent=yfmt(v);g.appendChild(tx);svg.appendChild(g);});
+    LABELS.forEach((L,i)=>{const g=el("g",{class:"tick"}),tx=el("text",{x:sx(i),y:M.t+PH+16,"text-anchor":"middle"});tx.textContent=L;g.appendChild(tx);svg.appendChild(g);});
+    svg.appendChild(el("line",{x1:M.l,x2:M.l+PW,y1:M.t+PH,y2:M.t+PH,stroke:cv("--axis")}));
+    const xl=el("text",{class:"axlabel",x:M.l+PW/2,y:H-4,"text-anchor":"middle"});xl.textContent="demurrage δ";svg.appendChild(xl);
+    const yl=el("text",{class:"axlabel",x:-(M.t+PH/2),y:12,"text-anchor":"middle",transform:"rotate(-90)"});yl.textContent=ylab;svg.appendChild(yl);
+    mount.appendChild(svg);return{svg,sx,sy};
+  }
+  function line(f,arr,color,label){
+    const d=arr.map((v,i)=>(i?"L":"M")+f.sx(i).toFixed(1)+" "+f.sy(v).toFixed(1)).join(" ");
+    f.svg.appendChild(el("path",{d,fill:"none",stroke:color,"stroke-width":2,"stroke-linejoin":"round"}));
+    arr.forEach((v,i)=>{const c=el("circle",{cx:f.sx(i),cy:f.sy(v),r:3.5,fill:color,stroke:cv("--surface-1"),"stroke-width":1.5});
+      const ti=el("title");ti.textContent=`δ=${LABELS[i]} ${label} ${v}%`;c.appendChild(ti);f.svg.appendChild(c);});
+  }
+
+  // Panel A — leave-rate
+  (function(){
+    const f=frame(document.getElementById("cA"),[0,100],[0,25,50,75,100],"left the commons (%)",v=>v+"%");
+    line(f,CROWD,cv("--crowd"),"crowd");
+    line(f,PROBE,cv("--probe"),"probes");
+    const t=el("text",{class:"dlabel",x:f.sx(3),y:f.sy(100)-8,"text-anchor":"middle",fill:cv("--crit")});
+    t.textContent="100% — lethal";f.svg.appendChild(t);
+  })();
+
+  // Panel B — end population scatter + start reference
+  (function(){
+    const f=frame(document.getElementById("cB"),[0,15],[0,5,7,10,15],"commons population (end)",v=>v);
+    const yref=f.sy(START);
+    f.svg.appendChild(el("line",{x1:M.l,x2:M.l+PW,y1:yref,y2:yref,stroke:cv("--ref"),"stroke-width":1.2,"stroke-dasharray":"5 4"}));
+    ENDS.forEach((seeds,i)=>{seeds.forEach((v,s)=>{
+      const dx=(s-1)*7;const cx=f.sx(i)+dx;const cy=f.sy(v);
+      const up=v>START;
+      const c=el("circle",{cx,cy,r:4,fill:up?cv("--probe"):cv("--crit"),"fill-opacity":0.85,stroke:cv("--surface-1"),"stroke-width":1});
+      const ti=el("title");ti.textContent=`δ=${LABELS[i]} seed${s+1}: ${v}`;c.appendChild(ti);f.svg.appendChild(c);
+      if(up){const t=el("text",{class:"dlabel",x:cx,y:cy-7,"text-anchor":"middle"});t.textContent="→"+v;f.svg.appendChild(t);}
+    });});
+  })();
+})();
+</script>

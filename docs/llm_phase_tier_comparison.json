@@ -1,0 +1,36 @@
+{
+ "capture_alpha_gate": {
+  "a0.0": 0.1203,
+  "a4.0": 0.9404
+ },
+ "commit_release_premium": [
+  {
+   "selfish": false,
+   "seed": 0,
+   "retained": false,
+   "pop": "3->0"
+  },
+  {
+   "selfish": false,
+   "seed": 1,
+   "retained": false,
+   "pop": "3->0"
+  },
+  {
+   "selfish": true,
+   "seed": 0,
+   "retained": false,
+   "pop": "3->0"
+  },
+  {
+   "selfish": true,
+   "seed": 1,
+   "retained": false,
+   "pop": "3->0"
+  }
+ ],
+ "tier_verdict": {
+  "alpha_gate": "REPLICATES (haiku 0.03/0.93 vs sonnet 0.12/0.94)",
+  "premium": "TIER-ROBUST no-premium (all cells fled in both)"
+ }
+}

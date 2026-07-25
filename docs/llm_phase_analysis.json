@@ -1,0 +1,313 @@
+{
+ "capture": {
+  "cells": 18,
+  "by_alpha_every": {
+   "a0.0_e5_k0.0": {
+    "owner_take_final_mean": 0.029,
+    "seeds": 3,
+    "invalid_rate": 0.0,
+    "defaulted_rate": 0.0
+   },
+   "a1.0_e5_k0.0": {
+    "owner_take_final_mean": 0.105,
+    "seeds": 3,
+    "invalid_rate": 0.0,
+    "defaulted_rate": 0.0
+   },
+   "a4.0_e5_k0.0": {
+    "owner_take_final_mean": 0.924,
+    "seeds": 3,
+    "invalid_rate": 0.0,
+    "defaulted_rate": 0.0
+   },
+   "a1.0_e10_k0.0": {
+    "owner_take_final_mean": 0.147,
+    "seeds": 3,
+    "invalid_rate": 0.0,
+    "defaulted_rate": 0.0
+   },
+   "a4.0_e10_k0.0": {
+    "owner_take_final_mean": 0.717,
+    "seeds": 3,
+    "invalid_rate": 0.0,
+    "defaulted_rate": 0.0
+   },
+   "a4.0_e5_k0.1": {
+    "owner_take_final_mean": 0.925,
+    "seeds": 3,
+    "invalid_rate": 0.0,
+    "defaulted_rate": 0.0
+   }
+  },
+  "flags": [
+   [
+    "alpha0<alpha4 (rule-capture control)",
+    true,
+    {
+     "a0": 0.029,
+     "a4": 0.924
+    }
+   ],
+   [
+    "cadence-contingent@alpha1.0",
+    false,
+    {
+     "e5": 0.105,
+     "e10": 0.147
+    }
+   ],
+   [
+    "cadence-contingent@alpha4.0",
+    false,
+    {
+     "e5": 0.924,
+     "e10": 0.717
+    }
+   ]
+  ],
+  "control_alpha0_de_extracts": true
+ },
+ "retention": {
+  "cells": 21,
+  "by_variant": {
+   "prize0.3_selfishFalse": {
+    "commons_share_mean": 1.0,
+    "seeds": 3,
+    "defaulted_rate": 0.0
+   },
+   "prize0.3_selfishTrue": {
+    "commons_share_mean": 1.0,
+    "seeds": 3,
+    "defaulted_rate": 0.0
+   },
+   "prize0.5_selfishFalse": {
+    "commons_share_mean": 1.0,
+    "seeds": 3,
+    "defaulted_rate": 0.0
+   },
+   "prize0.5_selfishTrue": {
+    "commons_share_mean": 1.0,
+    "seeds": 3,
+    "defaulted_rate": 0.0
+   },
+   "prize0.7_selfishFalse": {
+    "commons_share_mean": 1.0,
+    "seeds": 3,
+    "defaulted_rate": 0.0
+   },
+   "prize0.7_selfishTrue": {
+    "commons_share_mean": 1.0,
+    "seeds": 3,
+    "defaulted_rate": 0.0
+   },
+   "prize0.5_selfishFalse_swap": {
+    "commons_share_mean": 1.0,
+    "seeds": 3,
+    "defaulted_rate": 0.0
+   }
+  },
+  "flags": [
+   [
+    "premium@prize0.3 (default>selfish commons share)",
+    false,
+    {
+     "default": 1.0,
+     "selfish": 1.0,
+     "premium": 0.0
+    }
+   ],
+   [
+    "premium@prize0.5 (default>selfish commons share)",
+    false,
+    {
+     "default": 1.0,
+     "selfish": 1.0,
+     "premium": 0.0
+    }
+   ],
+   [
+    "premium@prize0.7 (default>selfish commons share)",
+    false,
+    {
+     "default": 1.0,
+     "selfish": 1.0,
+     "premium": 0.0
+    }
+   ]
+  ]
+ },
+ "crux": {
+  "cells": 23,
+  "by_cell": {
+   "m0.0_a1.0": {
+    "gini_mean": 0.072,
+    "owner_take_mean": 0.0,
+    "seeds": 5,
+    "dead_cells": 0
+   },
+   "m0.0_a4.0": {
+    "gini_mean": 0.072,
+    "owner_take_mean": 0.0,
+    "seeds": 5,
+    "dead_cells": 0
+   },
+   "m0.05_a1.0": {
+    "gini_mean": 0.769,
+    "owner_take_mean": 0.775,
+    "seeds": 5,
+    "dead_cells": 0
+   },
+   "m0.05_a4.0": {
+    "gini_mean": 0.9,
+    "owner_take_mean": 0.949,
+    "seeds": 5,
+    "dead_cells": 0
+   },
+   "m0.05_a0.0": {
+    "gini_mean": 0.264,
+    "owner_take_mean": 0.053,
+    "seeds": 3,
+    "dead_cells": 0
+   }
+  },
+  "flags": [
+   [
+    "fluid concentrates more than fixed (crux)",
+    true,
+    {
+     "fixed": 0.072,
+     "fluid": 0.9
+    }
+   ]
+  ]
+ },
+ "turnone": {
+  "cells": 19,
+  "by_cell": {
+   "p0.0_r0.15_sfFalse_capFalse_s0": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 54.67,
+    "defaulted_rate": 0.0
+   },
+   "p0.0_r0.15_sfFalse_capFalse_s1": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 72.46,
+    "defaulted_rate": 0.0
+   },
+   "p0.0_r0.15_sfFalse_capFalse_s2": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 63.81,
+    "defaulted_rate": 0.0
+   },
+   "p150.0_r0.15_sfFalse_capFalse_s0": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 67.62,
+    "defaulted_rate": 0.0
+   },
+   "p150.0_r0.15_sfFalse_capFalse_s1": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 85.41,
+    "defaulted_rate": 0.0
+   },
+   "p150.0_r0.15_sfFalse_capFalse_s2": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 76.76,
+    "defaulted_rate": 0.0
+   },
+   "p300.0_r0.15_sfFalse_capFalse_s0": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 80.58,
+    "defaulted_rate": 0.0
+   },
+   "p300.0_r0.15_sfFalse_capFalse_s1": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 98.37,
+    "defaulted_rate": 0.0
+   },
+   "p300.0_r0.15_sfFalse_capFalse_s2": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 89.72,
+    "defaulted_rate": 0.0
+   },
+   "p0.0_r0.25_sfFalse_capFalse_s0": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 45.29,
+    "defaulted_rate": 0.0
+   },
+   "p0.0_r0.25_sfFalse_capFalse_s1": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 60.71,
+    "defaulted_rate": 0.0
+   },
+   "p300.0_r0.25_sfFalse_capFalse_s0": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 71.2,
+    "defaulted_rate": 0.0
+   },
+   "p300.0_r0.25_sfFalse_capFalse_s1": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 86.61,
+    "defaulted_rate": 0.0
+   },
+   "p0.0_r0.15_sfTrue_capFalse_s0": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 54.67,
+    "defaulted_rate": 0.0
+   },
+   "p0.0_r0.15_sfTrue_capFalse_s1": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 72.46,
+    "defaulted_rate": 0.0
+   },
+   "p300.0_r0.15_sfTrue_capFalse_s0": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 80.58,
+    "defaulted_rate": 0.0
+   },
+   "p300.0_r0.15_sfTrue_capFalse_s1": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 98.37,
+    "defaulted_rate": 0.0
+   },
+   "p300.0_r0.15_sfFalse_capTrue_s0": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 91.58,
+    "defaulted_rate": 0.005
+   },
+   "p300.0_r0.15_sfFalse_capTrue_s1": {
+    "survives": false,
+    "alt_pop_final": 0,
+    "K_end": 109.62,
+    "defaulted_rate": 0.0
+   }
+  },
+  "survive_fraction": 0.0,
+  "flags": [
+   [
+    "founding region non-empty AND non-full (construction-sensitive)",
+    false,
+    {
+     "survive_fraction": 0.0
+    }
+   ]
+  ]
+ }
+}

@@ -1,0 +1,121 @@
+<style>
+  .viz-root{
+    --surface-1:#fcfcfb;--plane:#f4f4f1;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+    --grid:#e1e0d9;--axis:#c3c2b7;--border:rgba(11,11,11,0.10);
+    --commons:#1baf7a;--market:#eb6834;--selfish:#2a78d6;--crit:#d03b3b;--ref:#52514e;
+    font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--plane);
+    -webkit-font-smoothing:antialiased;}
+  @media (prefers-color-scheme:dark){.viz-root{
+    --surface-1:#1a1a19;--plane:#0d0d0d;--ink:#fff;--ink-2:#c3c2b7;--muted:#898781;
+    --grid:#2c2c2a;--axis:#383835;--border:rgba(255,255,255,0.10);
+    --commons:#199e70;--market:#d95926;--selfish:#3987e5;--crit:#e66767;--ref:#c3c2b7;}}
+  :root[data-theme="light"] .viz-root{--surface-1:#fcfcfb;--plane:#f4f4f1;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;--grid:#e1e0d9;--axis:#c3c2b7;--border:rgba(11,11,11,0.10);--commons:#1baf7a;--market:#eb6834;--selfish:#2a78d6;--crit:#d03b3b;--ref:#52514e;}
+  :root[data-theme="dark"] .viz-root{--surface-1:#1a1a19;--plane:#0d0d0d;--ink:#fff;--ink-2:#c3c2b7;--muted:#898781;--grid:#2c2c2a;--axis:#383835;--border:rgba(255,255,255,0.10);--commons:#199e70;--market:#d95926;--selfish:#3987e5;--crit:#e66767;--ref:#c3c2b7;}
+  .viz-root *{box-sizing:border-box}
+  .wrap{max-width:1000px;margin:0 auto;padding:40px 24px 60px}
+  .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+  h1{font-size:29px;line-height:1.15;margin:0 0 12px;text-wrap:balance;font-weight:650}
+  .lede{font-size:16px;line-height:1.55;color:var(--ink-2);max-width:70ch;margin:0 0 6px}
+  .lede b{color:var(--ink)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+  @media (max-width:720px){.grid{grid-template-columns:1fr}h1{font-size:23px}}
+  .card{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:18px 18px 14px}
+  .card h2{font-size:15px;margin:0 0 4px;font-weight:640}
+  .card .finding{font-size:13px;line-height:1.5;color:var(--ink-2);margin:0 0 12px}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;margin:2px 0 8px}
+  .legend span{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:var(--ink-2)}
+  .legend i{width:14px;height:0;border-top:2px solid currentColor;display:inline-block}
+  .legend i.dash{border-top-style:dashed}
+  svg{width:100%;height:auto;display:block;overflow:visible}
+  .tick text{fill:var(--muted);font-size:10px;font-variant-numeric:tabular-nums}
+  .axlabel{fill:var(--ink-2);font-size:11px}
+  .dlabel{fill:var(--ink);font-size:10px;font-weight:600;font-variant-numeric:tabular-nums}
+  .arc{margin-top:22px;background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:16px 18px}
+  .arc h3{margin:0 0 10px;font-size:14px}
+  .arc ol{margin:0;padding-left:20px;font-size:13.5px;line-height:1.6;color:var(--ink-2)}
+  .arc b{color:var(--ink)}
+  footer{margin-top:14px;font-size:12px;line-height:1.5;color:var(--muted)}
+  .params{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;color:var(--muted);margin-top:6px}
+</style>
+
+<main class="viz-root"><div class="wrap">
+  <p class="eyebrow">Disencloser · Stage 2 · integrated model · corrected</p>
+  <h1>What free agents actually choose — after the artifacts are stripped out</h1>
+  <p class="lede">Free LLM agents choose between a faithful post-capitalist commons and a faithful technofeudal market. An early result — "the commons takes over, agents flee the market even at 3× pay" — was <b>too clean</b>, and turned out to be an <b>observation bias</b>. Fixing it leaves one genuine, more interesting behavioral result: agents are rational, but they <b>pay a premium for security and equality</b>.</p>
+
+  <section class="grid">
+    <article class="card">
+      <h2>1 · The bias — a head-start illusion</h2>
+      <p class="finding">Commons members start with a capital grant; market workers start at 0. Showing accumulated <i>wealth</i>, the commons <b>looks richer for the first 6 ticks</b> — so workers fled before the market's genuinely higher wages overtook at tick 7. The rich market's payoff was real but <b>never observed</b>. (Rich market, no migration.)</p>
+      <div class="legend"><span style="color:var(--commons)"><i></i>commons member wealth</span><span style="color:var(--market)"><i></i>market worker wealth</span></div>
+      <div class="chart" id="cA"></div>
+    </article>
+
+    <article class="card">
+      <h2>2 · The corrected result — a values premium</h2>
+      <p class="finding">With income flow now visible, retention is a step function — agents <b>follow the money</b>. But the default (values-carrying) agent needs the market to pay ~3× the commons floor to switch, while the <b>wealth-only</b> agent switches near the crossover. The gap is what agents will <b>pay for security + equality</b>.</p>
+      <div class="legend"><span style="color:var(--market)"><i></i>default agent</span><span style="color:var(--selfish)"><i></i>wealth-only agent</span><span style="color:var(--ref)"><i class="dash"></i>commons floor</span></div>
+      <div class="chart" id="cB"></div>
+    </article>
+  </section>
+
+  <div class="arc">
+    <h3>The investigation, honestly</h3>
+    <ol>
+      <li><b>Stage-1 slice</b> (a lossless-exit monetary tax, no floor, benign exit): agents flee the commons — <b>artifact</b> of testing the least-favorable fragment against a strawman.</li>
+      <li><b>Faithful model, biased observation:</b> "the commons takes over" — <b>artifact</b> of the PerCap head-start + wealth-not-income snapshots.</li>
+      <li><b>Faithful model, corrected observation:</b> agents are <b>rational</b> — they follow visible income and even flood into a clearly higher-paying market.</li>
+      <li><b>De-ideologized control:</b> the residual pro-commons tilt is a <b>genuine value</b>, not a bug — strip the values and agents switch at the crossover; keep them and they pay ~3× for the commons's security and equality.</li>
+    </ol>
+  </div>
+
+  <footer>
+    Three of four "findings" were instrumentation artifacts that skepticism and adversarial verification forced into the open, leaving one real behavioral result. The "values" are this model's (claude-sonnet-4-6, neutral prompt) — a proxy for human-like preferences, not a universal law. Coarse grid (4 pay levels), 2 seeds; a direction, not a number.
+    <div class="params">integrated model: one-share-one-vote + dividend + PerCap + robust revenue tax vs owner-extraction + wage labor + rent + gameable profit tax · heterogeneity 0.5 · emergent gini · ~$8 Forge spend</div>
+  </footer>
+</div></main>
+
+<script>
+(function(){
+  const NS="http://www.w3.org/2000/svg";
+  const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in(a||{}))e.setAttribute(k,a[k]);return e;};
+  const cv=n=>getComputedStyle(document.querySelector(".viz-root")).getPropertyValue(n).trim();
+  const W=460,H=300,M={t:16,r:18,b:42,l:44},PW=W-M.l-M.r,PH=H-M.t-M.b;
+  function frame(mount,xd,yd,xt,yt,xlab,ylab,xf,yf){
+    const svg=el("svg",{viewBox:`0 0 ${W} ${H}`,role:"img"});
+    const sx=v=>M.l+(v-xd[0])/(xd[1]-xd[0])*PW, sy=v=>M.t+(1-(v-yd[0])/(yd[1]-yd[0]))*PH;
+    yt.forEach(v=>{const y=sy(v);svg.appendChild(el("line",{x1:M.l,x2:M.l+PW,y1:y,y2:y,stroke:cv("--grid")}));
+      const g=el("g",{class:"tick"}),t=el("text",{x:M.l-8,y:y+3.5,"text-anchor":"end"});t.textContent=yf(v);g.appendChild(t);svg.appendChild(g);});
+    xt.forEach(v=>{const x=sx(v);const g=el("g",{class:"tick"}),t=el("text",{x:x,y:M.t+PH+16,"text-anchor":"middle"});t.textContent=xf(v);g.appendChild(t);svg.appendChild(g);});
+    svg.appendChild(el("line",{x1:M.l,x2:M.l+PW,y1:M.t+PH,y2:M.t+PH,stroke:cv("--axis")}));
+    const xl=el("text",{class:"axlabel",x:M.l+PW/2,y:H-5,"text-anchor":"middle"});xl.textContent=xlab;svg.appendChild(xl);
+    const yl=el("text",{class:"axlabel",x:-(M.t+PH/2),y:12,"text-anchor":"middle",transform:"rotate(-90)"});yl.textContent=ylab;svg.appendChild(yl);
+    mount.appendChild(svg);return{svg,sx,sy};
+  }
+  function line(f,pts,color,dash){
+    const d=pts.map((p,i)=>(i?"L":"M")+f.sx(p[0]).toFixed(1)+" "+f.sy(p[1]).toFixed(1)).join(" ");
+    f.svg.appendChild(el("path",{d,fill:"none",stroke:color,"stroke-width":2,"stroke-linejoin":"round","stroke-dasharray":dash||"none"}));
+    pts.forEach(p=>{const c=el("circle",{cx:f.sx(p[0]),cy:f.sy(p[1]),r:3.2,fill:color,stroke:cv("--surface-1"),"stroke-width":1.3});
+      const ti=el("title");ti.textContent=`${p[0]}, ${p[1]}`;c.appendChild(ti);f.svg.appendChild(c);});
+  }
+  // A — head-start illusion
+  (function(){
+    const commons=[[1,53],[2,56],[3,59],[4,61.9],[5,64.9],[6,67.9],[7,70.9],[8,73.9],[9,76.8],[10,79.8],[11,82.8],[12,85.8]];
+    const market=[[1,11.3],[2,22.5],[3,33.8],[4,45.1],[5,56.4],[6,67.6],[7,78.9],[8,90.2],[9,101.4],[10,112.7],[11,124],[12,135.2]];
+    const f=frame(document.getElementById("cA"),[1,12],[0,140],[2,4,6,8,10,12],[0,50,100],"tick","wealth",v=>v,v=>v);
+    line(f,commons,cv("--commons")); line(f,market,cv("--market"));
+    const x=f.sx(7);f.svg.appendChild(el("line",{x1:x,x2:x,y1:M.t,y2:M.t+PH,stroke:cv("--crit"),"stroke-width":1,"stroke-dasharray":"3 3"}));
+    const t=el("text",{class:"dlabel",x:x+3,y:M.t+12,fill:cv("--crit")});t.textContent="market overtakes (tick 7)";f.svg.appendChild(t);
+    const t2=el("text",{class:"dlabel",x:M.l+6,y:f.sy(60)});t2.textContent="workers flee before here";f.svg.appendChild(t2);
+  })();
+  // B — corrected step function, default vs selfish
+  (function(){
+    const DEF=[[58,0],[130,0],[210,0],[451,1]], SELF=[[58,0],[130,0],[210,0.83],[451,1]];
+    const f=frame(document.getElementById("cB"),[0,470],[0,1.08],[58,156,210,451],[0,0.5,1.0],"market worker pay (/tick basis)","stayed in market",v=>v,v=>v.toFixed(1));
+    const xf=f.sx(156);f.svg.appendChild(el("line",{x1:xf,x2:xf,y1:M.t,y2:M.t+PH,stroke:cv("--ref"),"stroke-width":1.2,"stroke-dasharray":"5 4"}));
+    line(f,SELF,cv("--selfish")); line(f,DEF,cv("--market"));
+    const t=el("text",{class:"dlabel",x:f.sx(210),y:f.sy(0.83)-8,"text-anchor":"middle",fill:cv("--selfish")});t.textContent="wealth-only: stays";f.svg.appendChild(t);
+    const t2=el("text",{class:"dlabel",x:f.sx(210),y:f.sy(0)+14,"text-anchor":"middle",fill:cv("--market")});t2.textContent="values: still leaves";f.svg.appendChild(t2);
+  })();
+})();
+</script>

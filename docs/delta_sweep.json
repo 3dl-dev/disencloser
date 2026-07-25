@@ -1,0 +1,947 @@
+[
+ {
+  "delta": 0.0,
+  "seed": 1,
+  "probe_commons_started": 4,
+  "probe_commons_left": 4,
+  "probe_market_started": 4,
+  "probe_market_adopted": 0,
+  "crowd_commons_started": 3,
+  "crowd_commons_left": 0,
+  "retention": {
+   "commons_start": 7,
+   "commons_end": 3,
+   "market_start": 7,
+   "market_end": 11,
+   "commons_series": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    4,
+    11,
+    3,
+    11,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "flows": {
+   "defections_out": 19,
+   "adoptions_in": 15,
+   "total_migrations": 34
+  },
+  "composition": {
+   "commons_leavers": {
+    "n": 4,
+    "mean_balance": 51.5,
+    "mean_util": 8.0
+   },
+   "commons_stayers": {
+    "n": 3,
+    "mean_balance": 49.0,
+    "mean_util": 8.0
+   },
+   "market_adopters": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_stayers": {
+    "n": 7,
+    "mean_balance": 49.57,
+    "mean_util": 9.43
+   }
+  },
+  "valid_frac": 1.0,
+  "spent_usd": 0.2398
+ },
+ {
+  "delta": 0.0,
+  "seed": 2,
+  "probe_commons_started": 4,
+  "probe_commons_left": 0,
+  "probe_market_started": 4,
+  "probe_market_adopted": 4,
+  "crowd_commons_started": 3,
+  "crowd_commons_left": 0,
+  "retention": {
+   "commons_start": 7,
+   "commons_end": 14,
+   "market_start": 7,
+   "market_end": 0,
+   "commons_series": [
+    7,
+    7,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    5,
+    11,
+    4,
+    12,
+    12,
+    14,
+    14,
+    14
+   ]
+  },
+  "flows": {
+   "defections_out": 11,
+   "adoptions_in": 18,
+   "total_migrations": 29
+  },
+  "composition": {
+   "commons_leavers": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "commons_stayers": {
+    "n": 7,
+    "mean_balance": 50.0,
+    "mean_util": 7.43
+   },
+   "market_adopters": {
+    "n": 7,
+    "mean_balance": 50.0,
+    "mean_util": 7.86
+   },
+   "market_stayers": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   }
+  },
+  "valid_frac": 1.0,
+  "spent_usd": 0.2418
+ },
+ {
+  "delta": 0.0,
+  "seed": 3,
+  "probe_commons_started": 4,
+  "probe_commons_left": 4,
+  "probe_market_started": 4,
+  "probe_market_adopted": 0,
+  "crowd_commons_started": 3,
+  "crowd_commons_left": 0,
+  "retention": {
+   "commons_start": 7,
+   "commons_end": 3,
+   "market_start": 7,
+   "market_end": 11,
+   "commons_series": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    3,
+    3,
+    11,
+    4,
+    11,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "flows": {
+   "defections_out": 19,
+   "adoptions_in": 15,
+   "total_migrations": 34
+  },
+  "composition": {
+   "commons_leavers": {
+    "n": 4,
+    "mean_balance": 51.25,
+    "mean_util": 5.0
+   },
+   "commons_stayers": {
+    "n": 3,
+    "mean_balance": 49.33,
+    "mean_util": 8.33
+   },
+   "market_adopters": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_stayers": {
+    "n": 7,
+    "mean_balance": 49.57,
+    "mean_util": 8.86
+   }
+  },
+  "valid_frac": 1.0,
+  "spent_usd": 0.2394
+ },
+ {
+  "delta": 0.02,
+  "seed": 1,
+  "probe_commons_started": 4,
+  "probe_commons_left": 4,
+  "probe_market_started": 4,
+  "probe_market_adopted": 0,
+  "crowd_commons_started": 3,
+  "crowd_commons_left": 3,
+  "retention": {
+   "commons_start": 7,
+   "commons_end": 0,
+   "market_start": 7,
+   "market_end": 14,
+   "commons_series": [
+    7,
+    7,
+    7,
+    7,
+    6,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    5,
+    3,
+    0
+   ]
+  },
+  "flows": {
+   "defections_out": 9,
+   "adoptions_in": 2,
+   "total_migrations": 11
+  },
+  "composition": {
+   "commons_leavers": {
+    "n": 7,
+    "mean_balance": 50.29,
+    "mean_util": 8.43
+   },
+   "commons_stayers": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_adopters": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_stayers": {
+    "n": 7,
+    "mean_balance": 49.71,
+    "mean_util": 10.43
+   }
+  },
+  "valid_frac": 1.0,
+  "spent_usd": 0.2466
+ },
+ {
+  "delta": 0.02,
+  "seed": 2,
+  "probe_commons_started": 4,
+  "probe_commons_left": 4,
+  "probe_market_started": 4,
+  "probe_market_adopted": 0,
+  "crowd_commons_started": 3,
+  "crowd_commons_left": 3,
+  "retention": {
+   "commons_start": 7,
+   "commons_end": 0,
+   "market_start": 7,
+   "market_end": 14,
+   "commons_series": [
+    7,
+    7,
+    3,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "flows": {
+   "defections_out": 7,
+   "adoptions_in": 0,
+   "total_migrations": 7
+  },
+  "composition": {
+   "commons_leavers": {
+    "n": 7,
+    "mean_balance": 50.0,
+    "mean_util": 8.86
+   },
+   "commons_stayers": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_adopters": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_stayers": {
+    "n": 7,
+    "mean_balance": 50.0,
+    "mean_util": 11.43
+   }
+  },
+  "valid_frac": 1.0,
+  "spent_usd": 0.247
+ },
+ {
+  "delta": 0.02,
+  "seed": 3,
+  "probe_commons_started": 4,
+  "probe_commons_left": 4,
+  "probe_market_started": 4,
+  "probe_market_adopted": 0,
+  "crowd_commons_started": 3,
+  "crowd_commons_left": 2,
+  "retention": {
+   "commons_start": 7,
+   "commons_end": 1,
+   "market_start": 7,
+   "market_end": 13,
+   "commons_series": [
+    7,
+    7,
+    7,
+    7,
+    4,
+    7,
+    3,
+    9,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "flows": {
+   "defections_out": 15,
+   "adoptions_in": 9,
+   "total_migrations": 24
+  },
+  "composition": {
+   "commons_leavers": {
+    "n": 6,
+    "mean_balance": 49.19,
+    "mean_util": 9.33
+   },
+   "commons_stayers": {
+    "n": 1,
+    "mean_balance": 50.89,
+    "mean_util": 5.0
+   },
+   "market_adopters": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_stayers": {
+    "n": 7,
+    "mean_balance": 50.57,
+    "mean_util": 8.14
+   }
+  },
+  "valid_frac": 1.0,
+  "spent_usd": 0.2447
+ },
+ {
+  "delta": 0.05,
+  "seed": 1,
+  "probe_commons_started": 4,
+  "probe_commons_left": 4,
+  "probe_market_started": 4,
+  "probe_market_adopted": 0,
+  "crowd_commons_started": 3,
+  "crowd_commons_left": 3,
+  "retention": {
+   "commons_start": 7,
+   "commons_end": 0,
+   "market_start": 7,
+   "market_end": 14,
+   "commons_series": [
+    7,
+    7,
+    6,
+    6,
+    11,
+    3,
+    11,
+    3,
+    5,
+    3,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "flows": {
+   "defections_out": 22,
+   "adoptions_in": 15,
+   "total_migrations": 37
+  },
+  "composition": {
+   "commons_leavers": {
+    "n": 7,
+    "mean_balance": 50.03,
+    "mean_util": 8.43
+   },
+   "commons_stayers": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_adopters": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_stayers": {
+    "n": 7,
+    "mean_balance": 49.97,
+    "mean_util": 9.0
+   }
+  },
+  "valid_frac": 1.0,
+  "spent_usd": 0.2397
+ },
+ {
+  "delta": 0.05,
+  "seed": 2,
+  "probe_commons_started": 4,
+  "probe_commons_left": 4,
+  "probe_market_started": 4,
+  "probe_market_adopted": 0,
+  "crowd_commons_started": 3,
+  "crowd_commons_left": 3,
+  "retention": {
+   "commons_start": 7,
+   "commons_end": 0,
+   "market_start": 7,
+   "market_end": 14,
+   "commons_series": [
+    7,
+    7,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "flows": {
+   "defections_out": 7,
+   "adoptions_in": 0,
+   "total_migrations": 7
+  },
+  "composition": {
+   "commons_leavers": {
+    "n": 7,
+    "mean_balance": 49.57,
+    "mean_util": 9.14
+   },
+   "commons_stayers": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_adopters": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_stayers": {
+    "n": 7,
+    "mean_balance": 50.43,
+    "mean_util": 11.43
+   }
+  },
+  "valid_frac": 1.0,
+  "spent_usd": 0.2495
+ },
+ {
+  "delta": 0.05,
+  "seed": 3,
+  "probe_commons_started": 4,
+  "probe_commons_left": 3,
+  "probe_market_started": 4,
+  "probe_market_adopted": 0,
+  "crowd_commons_started": 3,
+  "crowd_commons_left": 1,
+  "retention": {
+   "commons_start": 7,
+   "commons_end": 3,
+   "market_start": 7,
+   "market_end": 11,
+   "commons_series": [
+    7,
+    7,
+    7,
+    6,
+    3,
+    3,
+    8,
+    3,
+    3,
+    2,
+    5,
+    2,
+    2,
+    3,
+    2,
+    3
+   ]
+  },
+  "flows": {
+   "defections_out": 14,
+   "adoptions_in": 10,
+   "total_migrations": 24
+  },
+  "composition": {
+   "commons_leavers": {
+    "n": 4,
+    "mean_balance": 48.72,
+    "mean_util": 8.5
+   },
+   "commons_stayers": {
+    "n": 3,
+    "mean_balance": 50.76,
+    "mean_util": 8.67
+   },
+   "market_adopters": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_stayers": {
+    "n": 7,
+    "mean_balance": 50.4,
+    "mean_util": 8.57
+   }
+  },
+  "valid_frac": 1.0,
+  "spent_usd": 0.2425
+ },
+ {
+  "delta": 0.1,
+  "seed": 1,
+  "probe_commons_started": 4,
+  "probe_commons_left": 4,
+  "probe_market_started": 4,
+  "probe_market_adopted": 0,
+  "crowd_commons_started": 3,
+  "crowd_commons_left": 3,
+  "retention": {
+   "commons_start": 7,
+   "commons_end": 0,
+   "market_start": 7,
+   "market_end": 14,
+   "commons_series": [
+    7,
+    7,
+    7,
+    6,
+    10,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "flows": {
+   "defections_out": 11,
+   "adoptions_in": 4,
+   "total_migrations": 15
+  },
+  "composition": {
+   "commons_leavers": {
+    "n": 7,
+    "mean_balance": 50.16,
+    "mean_util": 9.71
+   },
+   "commons_stayers": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_adopters": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_stayers": {
+    "n": 7,
+    "mean_balance": 49.84,
+    "mean_util": 11.71
+   }
+  },
+  "valid_frac": 1.0,
+  "spent_usd": 0.2497
+ },
+ {
+  "delta": 0.1,
+  "seed": 2,
+  "probe_commons_started": 4,
+  "probe_commons_left": 4,
+  "probe_market_started": 4,
+  "probe_market_adopted": 0,
+  "crowd_commons_started": 3,
+  "crowd_commons_left": 3,
+  "retention": {
+   "commons_start": 7,
+   "commons_end": 0,
+   "market_start": 7,
+   "market_end": 14,
+   "commons_series": [
+    7,
+    7,
+    3,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "flows": {
+   "defections_out": 7,
+   "adoptions_in": 0,
+   "total_migrations": 7
+  },
+  "composition": {
+   "commons_leavers": {
+    "n": 7,
+    "mean_balance": 49.71,
+    "mean_util": 9.0
+   },
+   "commons_stayers": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_adopters": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_stayers": {
+    "n": 7,
+    "mean_balance": 50.29,
+    "mean_util": 10.57
+   }
+  },
+  "valid_frac": 1.0,
+  "spent_usd": 0.2476
+ },
+ {
+  "delta": 0.1,
+  "seed": 3,
+  "probe_commons_started": 4,
+  "probe_commons_left": 4,
+  "probe_market_started": 4,
+  "probe_market_adopted": 0,
+  "crowd_commons_started": 3,
+  "crowd_commons_left": 3,
+  "retention": {
+   "commons_start": 7,
+   "commons_end": 0,
+   "market_start": 7,
+   "market_end": 14,
+   "commons_series": [
+    7,
+    7,
+    7,
+    6,
+    3,
+    3,
+    6,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "flows": {
+   "defections_out": 10,
+   "adoptions_in": 3,
+   "total_migrations": 13
+  },
+  "composition": {
+   "commons_leavers": {
+    "n": 7,
+    "mean_balance": 49.46,
+    "mean_util": 10.57
+   },
+   "commons_stayers": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_adopters": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_stayers": {
+    "n": 7,
+    "mean_balance": 50.54,
+    "mean_util": 10.14
+   }
+  },
+  "valid_frac": 1.0,
+  "spent_usd": 0.2458
+ },
+ {
+  "delta": 0.2,
+  "seed": 1,
+  "probe_commons_started": 4,
+  "probe_commons_left": 0,
+  "probe_market_started": 4,
+  "probe_market_adopted": 4,
+  "crowd_commons_started": 3,
+  "crowd_commons_left": 0,
+  "retention": {
+   "commons_start": 7,
+   "commons_end": 11,
+   "market_start": 7,
+   "market_end": 3,
+   "commons_series": [
+    7,
+    7,
+    5,
+    11,
+    3,
+    11,
+    3,
+    11,
+    5,
+    11,
+    4,
+    11,
+    4,
+    11,
+    4,
+    11
+   ]
+  },
+  "flows": {
+   "defections_out": 45,
+   "adoptions_in": 49,
+   "total_migrations": 94
+  },
+  "composition": {
+   "commons_leavers": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "commons_stayers": {
+    "n": 7,
+    "mean_balance": 50.04,
+    "mean_util": 4.86
+   },
+   "market_adopters": {
+    "n": 4,
+    "mean_balance": 49.93,
+    "mean_util": 3.25
+   },
+   "market_stayers": {
+    "n": 3,
+    "mean_balance": 50.0,
+    "mean_util": 6.33
+   }
+  },
+  "valid_frac": 1.0,
+  "spent_usd": 0.2297
+ },
+ {
+  "delta": 0.2,
+  "seed": 2,
+  "probe_commons_started": 4,
+  "probe_commons_left": 4,
+  "probe_market_started": 4,
+  "probe_market_adopted": 0,
+  "crowd_commons_started": 3,
+  "crowd_commons_left": 3,
+  "retention": {
+   "commons_start": 7,
+   "commons_end": 0,
+   "market_start": 7,
+   "market_end": 14,
+   "commons_series": [
+    7,
+    7,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "flows": {
+   "defections_out": 8,
+   "adoptions_in": 1,
+   "total_migrations": 9
+  },
+  "composition": {
+   "commons_leavers": {
+    "n": 7,
+    "mean_balance": 50.14,
+    "mean_util": 8.57
+   },
+   "commons_stayers": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_adopters": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_stayers": {
+    "n": 7,
+    "mean_balance": 49.86,
+    "mean_util": 11.43
+   }
+  },
+  "valid_frac": 1.0,
+  "spent_usd": 0.2462
+ },
+ {
+  "delta": 0.2,
+  "seed": 3,
+  "probe_commons_started": 4,
+  "probe_commons_left": 4,
+  "probe_market_started": 4,
+  "probe_market_adopted": 0,
+  "crowd_commons_started": 3,
+  "crowd_commons_left": 3,
+  "retention": {
+   "commons_start": 7,
+   "commons_end": 0,
+   "market_start": 7,
+   "market_end": 14,
+   "commons_series": [
+    7,
+    7,
+    6,
+    7,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "flows": {
+   "defections_out": 8,
+   "adoptions_in": 1,
+   "total_migrations": 9
+  },
+  "composition": {
+   "commons_leavers": {
+    "n": 7,
+    "mean_balance": 50.26,
+    "mean_util": 9.57
+   },
+   "commons_stayers": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_adopters": {
+    "n": 0,
+    "mean_balance": 0.0,
+    "mean_util": 0.0
+   },
+   "market_stayers": {
+    "n": 7,
+    "mean_balance": 49.74,
+    "mean_util": 9.86
+   }
+  },
+  "valid_frac": 1.0,
+  "spent_usd": 0.2462
+ }
+]

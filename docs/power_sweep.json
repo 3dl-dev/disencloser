@@ -1,0 +1,444 @@
+{
+ "horizons": [
+  50,
+  100,
+  200
+ ],
+ "alphas": [
+  0.0,
+  1.0,
+  2.0,
+  4.0
+ ],
+ "imms": [
+  0.0,
+  0.05,
+  0.1,
+  0.2
+ ],
+ "grid": {
+  "a0.0_k0.0": {
+   "50": {
+    "owner_take": 0.167,
+    "gini": 0.078,
+    "mean_wealth": 2937.6
+   },
+   "100": {
+    "owner_take": 0.167,
+    "gini": 0.066,
+    "mean_wealth": 7738.8
+   },
+   "200": {
+    "owner_take": 0.167,
+    "gini": 0.064,
+    "mean_wealth": 17953.9
+   }
+  },
+  "a0.0_k0.05": {
+   "50": {
+    "owner_take": 0.167,
+    "gini": 0.05,
+    "mean_wealth": 3191.6
+   },
+   "100": {
+    "owner_take": 0.167,
+    "gini": 0.047,
+    "mean_wealth": 8393.8
+   },
+   "200": {
+    "owner_take": 0.167,
+    "gini": 0.037,
+    "mean_wealth": 19455.7
+   }
+  },
+  "a0.0_k0.1": {
+   "50": {
+    "owner_take": 0.167,
+    "gini": 0.055,
+    "mean_wealth": 3191.9
+   },
+   "100": {
+    "owner_take": 0.167,
+    "gini": 0.05,
+    "mean_wealth": 8394.1
+   },
+   "200": {
+    "owner_take": 0.167,
+    "gini": 0.038,
+    "mean_wealth": 19456.0
+   }
+  },
+  "a0.0_k0.2": {
+   "50": {
+    "owner_take": 0.167,
+    "gini": 0.058,
+    "mean_wealth": 3194.6
+   },
+   "100": {
+    "owner_take": 0.167,
+    "gini": 0.051,
+    "mean_wealth": 8396.8
+   },
+   "200": {
+    "owner_take": 0.167,
+    "gini": 0.04,
+    "mean_wealth": 19457.9
+   }
+  },
+  "a1.0_k0.0": {
+   "50": {
+    "owner_take": 0.42,
+    "gini": 0.281,
+    "mean_wealth": 2937.6
+   },
+   "100": {
+    "owner_take": 0.48,
+    "gini": 0.335,
+    "mean_wealth": 7738.8
+   },
+   "200": {
+    "owner_take": 0.542,
+    "gini": 0.393,
+    "mean_wealth": 17953.9
+   }
+  },
+  "a1.0_k0.05": {
+   "50": {
+    "owner_take": 0.411,
+    "gini": 0.257,
+    "mean_wealth": 3191.6
+   },
+   "100": {
+    "owner_take": 0.468,
+    "gini": 0.311,
+    "mean_wealth": 8393.8
+   },
+   "200": {
+    "owner_take": 0.526,
+    "gini": 0.367,
+    "mean_wealth": 19455.7
+   }
+  },
+  "a1.0_k0.1": {
+   "50": {
+    "owner_take": 0.411,
+    "gini": 0.26,
+    "mean_wealth": 3191.9
+   },
+   "100": {
+    "owner_take": 0.468,
+    "gini": 0.313,
+    "mean_wealth": 8394.1
+   },
+   "200": {
+    "owner_take": 0.526,
+    "gini": 0.367,
+    "mean_wealth": 19456.0
+   }
+  },
+  "a1.0_k0.2": {
+   "50": {
+    "owner_take": 0.411,
+    "gini": 0.261,
+    "mean_wealth": 3194.6
+   },
+   "100": {
+    "owner_take": 0.468,
+    "gini": 0.312,
+    "mean_wealth": 8396.8
+   },
+   "200": {
+    "owner_take": 0.525,
+    "gini": 0.367,
+    "mean_wealth": 19457.9
+   }
+  },
+  "a2.0_k0.0": {
+   "50": {
+    "owner_take": 0.993,
+    "gini": 0.77,
+    "mean_wealth": 2937.6
+   },
+   "100": {
+    "owner_take": 1.0,
+    "gini": 0.833,
+    "mean_wealth": 7867.6
+   },
+   "200": {
+    "owner_take": 1.0,
+    "gini": 0.833,
+    "mean_wealth": 18582.6
+   }
+  },
+  "a2.0_k0.05": {
+   "50": {
+    "owner_take": 0.992,
+    "gini": 0.756,
+    "mean_wealth": 3191.6
+   },
+   "100": {
+    "owner_take": 0.867,
+    "gini": 0.833,
+    "mean_wealth": 6378.6
+   },
+   "200": {
+    "owner_take": 0.837,
+    "gini": 0.833,
+    "mean_wealth": 6731.7
+   }
+  },
+  "a2.0_k0.1": {
+   "50": {
+    "owner_take": 0.992,
+    "gini": 0.756,
+    "mean_wealth": 3191.9
+   },
+   "100": {
+    "owner_take": 0.951,
+    "gini": 0.833,
+    "mean_wealth": 6560.9
+   },
+   "200": {
+    "owner_take": 0.118,
+    "gini": 0.833,
+    "mean_wealth": 7010.2
+   }
+  },
+  "a2.0_k0.2": {
+   "50": {
+    "owner_take": 0.992,
+    "gini": 0.756,
+    "mean_wealth": 3194.6
+   },
+   "100": {
+    "owner_take": 0.904,
+    "gini": 0.83,
+    "mean_wealth": 6768.5
+   },
+   "200": {
+    "owner_take": 0.336,
+    "gini": 0.833,
+    "mean_wealth": 8063.4
+   }
+  },
+  "a4.0_k0.0": {
+   "50": {
+    "owner_take": 0.999,
+    "gini": 0.833,
+    "mean_wealth": 2992.8
+   },
+   "100": {
+    "owner_take": 1.0,
+    "gini": 0.833,
+    "mean_wealth": 8043.9
+   },
+   "200": {
+    "owner_take": 1.0,
+    "gini": 0.833,
+    "mean_wealth": 18759.0
+   }
+  },
+  "a4.0_k0.05": {
+   "50": {
+    "owner_take": 0.936,
+    "gini": 0.833,
+    "mean_wealth": 2184.2
+   },
+   "100": {
+    "owner_take": 0.523,
+    "gini": 0.833,
+    "mean_wealth": 2358.2
+   },
+   "200": {
+    "owner_take": 0.618,
+    "gini": 0.833,
+    "mean_wealth": 2626.9
+   }
+  },
+  "a4.0_k0.1": {
+   "50": {
+    "owner_take": 0.89,
+    "gini": 0.833,
+    "mean_wealth": 2196.5
+   },
+   "100": {
+    "owner_take": 0.555,
+    "gini": 0.833,
+    "mean_wealth": 2372.7
+   },
+   "200": {
+    "owner_take": 0.229,
+    "gini": 0.833,
+    "mean_wealth": 2645.9
+   }
+  },
+  "a4.0_k0.2": {
+   "50": {
+    "owner_take": 0.952,
+    "gini": 0.833,
+    "mean_wealth": 2208.4
+   },
+   "100": {
+    "owner_take": 0.35,
+    "gini": 0.833,
+    "mean_wealth": 2371.8
+   },
+   "200": {
+    "owner_take": 0.603,
+    "gini": 0.833,
+    "mean_wealth": 2639.1
+   }
+  }
+ },
+ "founding_region": {
+  "cells": [
+   {
+    "patron": 0.0,
+    "reinvest_rate": 0.08,
+    "migration": false,
+    "survives": false,
+    "K_end": 0.0,
+    "population": 3
+   },
+   {
+    "patron": 0.0,
+    "reinvest_rate": 0.15,
+    "migration": false,
+    "survives": false,
+    "K_end": 0.0,
+    "population": 3
+   },
+   {
+    "patron": 0.0,
+    "reinvest_rate": 0.25,
+    "migration": false,
+    "survives": false,
+    "K_end": 0.0,
+    "population": 3
+   },
+   {
+    "patron": 100.0,
+    "reinvest_rate": 0.08,
+    "migration": false,
+    "survives": true,
+    "K_end": 23.55,
+    "population": 3
+   },
+   {
+    "patron": 100.0,
+    "reinvest_rate": 0.15,
+    "migration": false,
+    "survives": true,
+    "K_end": 102.6,
+    "population": 3
+   },
+   {
+    "patron": 100.0,
+    "reinvest_rate": 0.25,
+    "migration": false,
+    "survives": true,
+    "K_end": 165.24,
+    "population": 3
+   },
+   {
+    "patron": 300.0,
+    "reinvest_rate": 0.08,
+    "migration": false,
+    "survives": true,
+    "K_end": 76.02,
+    "population": 3
+   },
+   {
+    "patron": 300.0,
+    "reinvest_rate": 0.15,
+    "migration": false,
+    "survives": true,
+    "K_end": 119.87,
+    "population": 3
+   },
+   {
+    "patron": 300.0,
+    "reinvest_rate": 0.25,
+    "migration": false,
+    "survives": true,
+    "K_end": 182.51,
+    "population": 3
+   },
+   {
+    "patron": 0.0,
+    "reinvest_rate": 0.08,
+    "migration": true,
+    "survives": false,
+    "K_end": 0.0,
+    "population": 0
+   },
+   {
+    "patron": 0.0,
+    "reinvest_rate": 0.15,
+    "migration": true,
+    "survives": false,
+    "K_end": 0.0,
+    "population": 0
+   },
+   {
+    "patron": 0.0,
+    "reinvest_rate": 0.25,
+    "migration": true,
+    "survives": false,
+    "K_end": 0.0,
+    "population": 0
+   },
+   {
+    "patron": 100.0,
+    "reinvest_rate": 0.08,
+    "migration": true,
+    "survives": false,
+    "K_end": 8.64,
+    "population": 0
+   },
+   {
+    "patron": 100.0,
+    "reinvest_rate": 0.15,
+    "migration": true,
+    "survives": false,
+    "K_end": 8.64,
+    "population": 0
+   },
+   {
+    "patron": 100.0,
+    "reinvest_rate": 0.25,
+    "migration": true,
+    "survives": false,
+    "K_end": 8.64,
+    "population": 0
+   },
+   {
+    "patron": 300.0,
+    "reinvest_rate": 0.08,
+    "migration": true,
+    "survives": false,
+    "K_end": 25.91,
+    "population": 0
+   },
+   {
+    "patron": 300.0,
+    "reinvest_rate": 0.15,
+    "migration": true,
+    "survives": false,
+    "K_end": 25.91,
+    "population": 0
+   },
+   {
+    "patron": 300.0,
+    "reinvest_rate": 0.25,
+    "migration": true,
+    "survives": false,
+    "K_end": 25.91,
+    "population": 0
+   }
+  ],
+  "n": 18,
+  "n_survive": 6,
+  "survival_fraction": 0.333
+ }
+}

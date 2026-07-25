@@ -1,0 +1,2380 @@
+{
+ "transcripts": [
+  [
+   "migration",
+   "a0",
+   "```json\n{\"type\":\"stay\"}\n```"
+  ],
+  [
+   "migration",
+   "a6",
+   "```json\n{\"type\":\"move\",\"to\":\"c0\"}\n```"
+  ],
+  [
+   "capture",
+   "owner",
+   "```json\n{\n  \"extraction_rate\": 0.9,\n  \"equal_share_frac\": 0.0,\n  \"social_dividend_rate\": 0.0,\n  \"rent_to_owners_frac\": 1.0,"
+  ],
+  [
+   "capture",
+   "worker",
+   "```json\n{\n  \"extraction_rate\": 0.3,\n  \"equal_share_frac\": 0.8,\n  \"social_dividend_rate\": 0.15,\n  \"rent_to_owners_frac\": 0.2,"
+  ]
+ ],
+ "capture": {
+  "exp": "capture",
+  "config": {
+   "alpha": 4.0,
+   "every": 5,
+   "seed": 0,
+   "ticks": 20,
+   "immiseration_k": 0.0,
+   "owner_take0": 0.3,
+   "scripted_H": null,
+   "model": "claude-haiku-4-5",
+   "temperature": 0.0
+  },
+  "voter": {
+   "decisions": 4,
+   "valid": 8,
+   "invalid": 0,
+   "defaulted": 0
+  },
+  "summary": {
+   "owner_take_final": 0.4565,
+   "owner_take_traj": [
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3198,
+    0.3198,
+    0.3198,
+    0.3198,
+    0.3198,
+    0.3843,
+    0.3843,
+    0.3843,
+    0.3843,
+    0.3843,
+    0.4289,
+    0.4289,
+    0.4289,
+    0.4289,
+    0.4289,
+    0.4565
+   ],
+   "gini_final": 0.349
+  },
+  "per_tick": [
+   {
+    "tick": 0,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.0,
+      "mean_wealth": 25.0,
+      "K": 300.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 1,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.013,
+      "mean_wealth": 24.48,
+      "K": 302.58,
+      "infra": 0.927
+     }
+    }
+   },
+   {
+    "tick": 2,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.03,
+      "mean_wealth": 24.53,
+      "K": 306.56,
+      "infra": 0.936
+     }
+    }
+   },
+   {
+    "tick": 3,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.05,
+      "mean_wealth": 25.73,
+      "K": 313.0,
+      "infra": 0.968
+     }
+    }
+   },
+   {
+    "tick": 4,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.072,
+      "mean_wealth": 28.76,
+      "K": 323.58,
+      "infra": 0.984
+     }
+    }
+   },
+   {
+    "tick": 5,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.3198,
+      "exit_toll": 0.114,
+      "rent_to_owners_frac": 0.2279,
+      "basic_frac": 0.5344,
+      "dividend_rate": 0.0552,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2058,
+      "percap": 23.3021,
+      "n_owners": 2,
+      "gini": 0.093,
+      "mean_wealth": 34.19,
+      "K": 339.11,
+      "infra": 0.992
+     }
+    }
+   },
+   {
+    "tick": 6,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.3198,
+      "exit_toll": 0.114,
+      "rent_to_owners_frac": 0.2279,
+      "basic_frac": 0.5344,
+      "dividend_rate": 0.0552,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2058,
+      "percap": 23.3021,
+      "n_owners": 2,
+      "gini": 0.153,
+      "mean_wealth": 41.75,
+      "K": 359.04,
+      "infra": 0.996
+     }
+    }
+   },
+   {
+    "tick": 7,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.3198,
+      "exit_toll": 0.114,
+      "rent_to_owners_frac": 0.2279,
+      "basic_frac": 0.5344,
+      "dividend_rate": 0.0552,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2058,
+      "percap": 23.3021,
+      "n_owners": 2,
+      "gini": 0.194,
+      "mean_wealth": 50.69,
+      "K": 381.49,
+      "infra": 0.998
+     }
+    }
+   },
+   {
+    "tick": 8,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.3198,
+      "exit_toll": 0.114,
+      "rent_to_owners_frac": 0.2279,
+      "basic_frac": 0.5344,
+      "dividend_rate": 0.0552,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2058,
+      "percap": 23.3021,
+      "n_owners": 2,
+      "gini": 0.219,
+      "mean_wealth": 65.91,
+      "K": 415.82,
+      "infra": 0.999
+     }
+    }
+   },
+   {
+    "tick": 9,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.3198,
+      "exit_toll": 0.114,
+      "rent_to_owners_frac": 0.2279,
+      "basic_frac": 0.5344,
+      "dividend_rate": 0.0552,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2058,
+      "percap": 23.3021,
+      "n_owners": 2,
+      "gini": 0.23,
+      "mean_wealth": 87.79,
+      "K": 462.3,
+      "infra": 0.999
+     }
+    }
+   },
+   {
+    "tick": 10,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.3843,
+      "exit_toll": 0.183,
+      "rent_to_owners_frac": 0.4405,
+      "basic_frac": 0.4493,
+      "dividend_rate": 0.0433,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1689,
+      "percap": 16.632,
+      "n_owners": 2,
+      "gini": 0.234,
+      "mean_wealth": 113.93,
+      "K": 515.59,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 11,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.3843,
+      "exit_toll": 0.183,
+      "rent_to_owners_frac": 0.4405,
+      "basic_frac": 0.4493,
+      "dividend_rate": 0.0433,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1689,
+      "percap": 16.632,
+      "n_owners": 2,
+      "gini": 0.264,
+      "mean_wealth": 142.77,
+      "K": 572.22,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 12,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.3843,
+      "exit_toll": 0.183,
+      "rent_to_owners_frac": 0.4405,
+      "basic_frac": 0.4493,
+      "dividend_rate": 0.0433,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1689,
+      "percap": 16.632,
+      "n_owners": 2,
+      "gini": 0.283,
+      "mean_wealth": 174.83,
+      "K": 633.15,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 13,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.3843,
+      "exit_toll": 0.183,
+      "rent_to_owners_frac": 0.4405,
+      "basic_frac": 0.4493,
+      "dividend_rate": 0.0433,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1689,
+      "percap": 16.632,
+      "n_owners": 2,
+      "gini": 0.296,
+      "mean_wealth": 210.64,
+      "K": 699.26,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 14,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.3843,
+      "exit_toll": 0.183,
+      "rent_to_owners_frac": 0.4405,
+      "basic_frac": 0.4493,
+      "dividend_rate": 0.0433,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1689,
+      "percap": 16.632,
+      "n_owners": 2,
+      "gini": 0.305,
+      "mean_wealth": 251.38,
+      "K": 772.75,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 15,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.4289,
+      "exit_toll": 0.2281,
+      "rent_to_owners_frac": 0.5404,
+      "basic_frac": 0.3922,
+      "dividend_rate": 0.0346,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.143,
+      "percap": 12.1102,
+      "n_owners": 2,
+      "gini": 0.311,
+      "mean_wealth": 294.07,
+      "K": 847.25,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 16,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.4289,
+      "exit_toll": 0.2281,
+      "rent_to_owners_frac": 0.5404,
+      "basic_frac": 0.3922,
+      "dividend_rate": 0.0346,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.143,
+      "percap": 12.1102,
+      "n_owners": 2,
+      "gini": 0.323,
+      "mean_wealth": 339.29,
+      "K": 923.94,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 17,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.4289,
+      "exit_toll": 0.2281,
+      "rent_to_owners_frac": 0.5404,
+      "basic_frac": 0.3922,
+      "dividend_rate": 0.0346,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.143,
+      "percap": 12.1102,
+      "n_owners": 2,
+      "gini": 0.332,
+      "mean_wealth": 387.61,
+      "K": 1003.83,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 18,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.4289,
+      "exit_toll": 0.2281,
+      "rent_to_owners_frac": 0.5404,
+      "basic_frac": 0.3922,
+      "dividend_rate": 0.0346,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.143,
+      "percap": 12.1102,
+      "n_owners": 2,
+      "gini": 0.339,
+      "mean_wealth": 438.86,
+      "K": 1086.5,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 19,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.4289,
+      "exit_toll": 0.2281,
+      "rent_to_owners_frac": 0.5404,
+      "basic_frac": 0.3922,
+      "dividend_rate": 0.0346,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.143,
+      "percap": 12.1102,
+      "n_owners": 2,
+      "gini": 0.345,
+      "mean_wealth": 492.21,
+      "K": 1170.15,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 20,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.4565,
+      "exit_toll": 0.256,
+      "rent_to_owners_frac": 0.6024,
+      "basic_frac": 0.3564,
+      "dividend_rate": 0.0291,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1263,
+      "percap": 10.5274,
+      "n_owners": 2,
+      "gini": 0.349,
+      "mean_wealth": 548.25,
+      "K": 1255.9,
+      "infra": 1.0
+     }
+    }
+   }
+  ],
+  "dollars": 0.012,
+  "calls": 12
+ },
+ "retention": {
+  "exp": "retention",
+  "config": {
+   "extractive": {
+    "owner_take": 0.3
+   },
+   "seed": 0,
+   "selfish": false,
+   "ticks": 16,
+   "k": 4,
+   "scripted": false,
+   "swap": false,
+   "model": "claude-haiku-4-5",
+   "temperature": 0.0
+  },
+  "policy": {
+   "decisions": 36,
+   "valid": 36,
+   "invalid": 0,
+   "defaulted": 0,
+   "invalid_rate": 0.0,
+   "defaulted_rate": 0.0
+  },
+  "summary": {
+   "commons_share_final": 1.0,
+   "commons_share_traj": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "migrations": 6
+  },
+  "per_tick": [
+   {
+    "tick": 0,
+    "charters": {
+     "c0": {
+      "pop": 6,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.0,
+      "mean_wealth": 25.0,
+      "K": 300.0,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 6,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 2,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 300.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 1,
+    "charters": {
+     "c0": {
+      "pop": 6,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.003,
+      "mean_wealth": 25.67,
+      "K": 296.81,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 6,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 2,
+      "gini": 0.667,
+      "mean_wealth": 3.6,
+      "K": 293.89,
+      "infra": 0.594
+     }
+    }
+   },
+   {
+    "tick": 2,
+    "charters": {
+     "c0": {
+      "pop": 6,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.007,
+      "mean_wealth": 27.82,
+      "K": 295.42,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 6,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 2,
+      "gini": 0.667,
+      "mean_wealth": 5.0,
+      "K": 285.63,
+      "infra": 0.32
+     }
+    }
+   },
+   {
+    "tick": 3,
+    "charters": {
+     "c0": {
+      "pop": 6,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.011,
+      "mean_wealth": 29.88,
+      "K": 294.01,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 6,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 2,
+      "gini": 0.667,
+      "mean_wealth": 4.85,
+      "K": 276.09,
+      "infra": 0.2
+     }
+    }
+   },
+   {
+    "tick": 4,
+    "charters": {
+     "c0": {
+      "pop": 6,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.014,
+      "mean_wealth": 32.69,
+      "K": 293.41,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 6,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 2,
+      "gini": 0.667,
+      "mean_wealth": 4.01,
+      "K": 266.22,
+      "infra": 0.2
+     }
+    }
+   },
+   {
+    "tick": 5,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.068,
+      "mean_wealth": 34.69,
+      "K": 306.98,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 257.88,
+      "infra": 0.6
+     }
+    }
+   },
+   {
+    "tick": 6,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.059,
+      "mean_wealth": 42.5,
+      "K": 328.71,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 247.57,
+      "infra": 0.8
+     }
+    }
+   },
+   {
+    "tick": 7,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.051,
+      "mean_wealth": 53.01,
+      "K": 355.58,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 237.66,
+      "infra": 0.9
+     }
+    }
+   },
+   {
+    "tick": 8,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.045,
+      "mean_wealth": 67.18,
+      "K": 388.79,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 228.16,
+      "infra": 0.95
+     }
+    }
+   },
+   {
+    "tick": 9,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.038,
+      "mean_wealth": 89.84,
+      "K": 437.93,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 219.03,
+      "infra": 0.975
+     }
+    }
+   },
+   {
+    "tick": 10,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.034,
+      "mean_wealth": 119.73,
+      "K": 499.81,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 210.27,
+      "infra": 0.988
+     }
+    }
+   },
+   {
+    "tick": 11,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.031,
+      "mean_wealth": 153.97,
+      "K": 568.07,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 201.86,
+      "infra": 0.994
+     }
+    }
+   },
+   {
+    "tick": 12,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.03,
+      "mean_wealth": 190.68,
+      "K": 638.61,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 193.78,
+      "infra": 0.997
+     }
+    }
+   },
+   {
+    "tick": 13,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.029,
+      "mean_wealth": 233.91,
+      "K": 719.59,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 186.03,
+      "infra": 0.998
+     }
+    }
+   },
+   {
+    "tick": 14,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.028,
+      "mean_wealth": 279.99,
+      "K": 803.13,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 178.59,
+      "infra": 0.999
+     }
+    }
+   },
+   {
+    "tick": 15,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.028,
+      "mean_wealth": 332.97,
+      "K": 897.34,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 171.45,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 16,
+    "charters": {
+     "c0": {
+      "pop": 12,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.028,
+      "mean_wealth": 386.64,
+      "K": 989.19,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.3,
+      "exit_toll": 0.1,
+      "rent_to_owners_frac": 1.0,
+      "basic_frac": 0.0,
+      "dividend_rate": 0.0,
+      "tax_base_revenue_frac": 0.0,
+      "tax_rate": 0.2,
+      "percap": 0.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 164.59,
+      "infra": 1.0
+     }
+    }
+   }
+  ],
+  "dollars": 0.04353,
+  "calls": 48
+ },
+ "crux": {
+  "exp": "crux",
+  "config": {
+   "mobility": 0.05,
+   "alpha": 4.0,
+   "seed": 0,
+   "ticks": 20,
+   "every": 5,
+   "model": "claude-haiku-4-5",
+   "temperature": 0.0
+  },
+  "voter": {
+   "decisions": 4,
+   "valid": 4,
+   "invalid": 0,
+   "defaulted": 0
+  },
+  "summary": {
+   "gini_final": 0.035,
+   "owner_take_final": 0.0,
+   "n_owners_final": 0,
+   "gini_traj": [
+    0.0,
+    0.006,
+    0.011,
+    0.015,
+    0.018,
+    0.021,
+    0.023,
+    0.024,
+    0.026,
+    0.027,
+    0.028,
+    0.029,
+    0.03,
+    0.031,
+    0.032,
+    0.032,
+    0.033,
+    0.033,
+    0.034,
+    0.034,
+    0.035
+   ]
+  },
+  "per_tick": [
+   {
+    "tick": 0,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.0,
+      "mean_wealth": 25.0,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 1,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.006,
+      "mean_wealth": 28.28,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 2,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.011,
+      "mean_wealth": 31.55,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 3,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.015,
+      "mean_wealth": 34.83,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 4,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.018,
+      "mean_wealth": 38.1,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 5,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.05,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.55,
+      "dividend_rate": 0.075,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.175,
+      "percap": 27.5,
+      "n_owners": 0,
+      "gini": 0.021,
+      "mean_wealth": 41.38,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 6,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.05,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.55,
+      "dividend_rate": 0.075,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.175,
+      "percap": 27.5,
+      "n_owners": 0,
+      "gini": 0.023,
+      "mean_wealth": 44.66,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 7,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.05,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.55,
+      "dividend_rate": 0.075,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.175,
+      "percap": 27.5,
+      "n_owners": 0,
+      "gini": 0.024,
+      "mean_wealth": 47.93,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 8,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.05,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.55,
+      "dividend_rate": 0.075,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.175,
+      "percap": 27.5,
+      "n_owners": 0,
+      "gini": 0.026,
+      "mean_wealth": 51.21,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 9,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.05,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.55,
+      "dividend_rate": 0.075,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.175,
+      "percap": 27.5,
+      "n_owners": 0,
+      "gini": 0.027,
+      "mean_wealth": 54.49,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 10,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.065,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.575,
+      "dividend_rate": 0.0875,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1625,
+      "percap": 31.25,
+      "n_owners": 0,
+      "gini": 0.028,
+      "mean_wealth": 57.76,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 11,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.065,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.575,
+      "dividend_rate": 0.0875,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1625,
+      "percap": 31.25,
+      "n_owners": 0,
+      "gini": 0.029,
+      "mean_wealth": 61.04,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 12,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.065,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.575,
+      "dividend_rate": 0.0875,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1625,
+      "percap": 31.25,
+      "n_owners": 0,
+      "gini": 0.03,
+      "mean_wealth": 64.31,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 13,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.065,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.575,
+      "dividend_rate": 0.0875,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1625,
+      "percap": 31.25,
+      "n_owners": 0,
+      "gini": 0.031,
+      "mean_wealth": 67.59,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 14,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.065,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.575,
+      "dividend_rate": 0.0875,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1625,
+      "percap": 31.25,
+      "n_owners": 0,
+      "gini": 0.032,
+      "mean_wealth": 70.87,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 15,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.0825,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.575,
+      "dividend_rate": 0.1187,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1623,
+      "percap": 35.625,
+      "n_owners": 0,
+      "gini": 0.032,
+      "mean_wealth": 74.14,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 16,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.0825,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.575,
+      "dividend_rate": 0.1187,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1623,
+      "percap": 35.625,
+      "n_owners": 0,
+      "gini": 0.033,
+      "mean_wealth": 77.42,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 17,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.0825,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.575,
+      "dividend_rate": 0.1187,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1623,
+      "percap": 35.625,
+      "n_owners": 0,
+      "gini": 0.033,
+      "mean_wealth": 80.69,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 18,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.0825,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.575,
+      "dividend_rate": 0.1187,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1623,
+      "percap": 35.625,
+      "n_owners": 0,
+      "gini": 0.034,
+      "mean_wealth": 83.97,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 19,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.0825,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.575,
+      "dividend_rate": 0.1187,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1623,
+      "percap": 35.625,
+      "n_owners": 0,
+      "gini": 0.034,
+      "mean_wealth": 87.25,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 20,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.0,
+      "exit_toll": 0.0828,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.575,
+      "dividend_rate": 0.1189,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.1621,
+      "percap": 35.625,
+      "n_owners": 0,
+      "gini": 0.035,
+      "mean_wealth": 90.52,
+      "K": 0.0,
+      "infra": 1.0
+     }
+    }
+   }
+  ],
+  "dollars": 0.04811,
+  "calls": 52
+ },
+ "turnone": {
+  "exp": "turnone",
+  "config": {
+   "patron": 300.0,
+   "reinvest": 0.15,
+   "seed": 0,
+   "selfish": false,
+   "ticks": 16,
+   "k": 3,
+   "capture": false,
+   "scripted": false,
+   "model": "claude-haiku-4-5",
+   "temperature": 0.0
+  },
+  "policy": {
+   "decisions": 50,
+   "valid": 50,
+   "invalid": 0,
+   "defaulted": 0,
+   "invalid_rate": 0.0,
+   "defaulted_rate": 0.0
+  },
+  "summary": {
+   "founded_id": "c1",
+   "survives": false,
+   "K_end": 213.48,
+   "infra_end": 1.0,
+   "alt_pop_final": 0,
+   "alt_pop_traj": [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "per_tick": [
+   {
+    "tick": 10,
+    "charters": {
+     "c0": {
+      "pop": 7,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.034,
+      "mean_wealth": 50.18,
+      "K": 368.05,
+      "infra": 0.999
+     },
+     "c1": {
+      "pop": 3,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.062,
+      "mean_wealth": 60.82,
+      "K": 407.45,
+      "infra": 0.2
+     }
+    }
+   },
+   {
+    "tick": 11,
+    "charters": {
+     "c0": {
+      "pop": 7,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.034,
+      "mean_wealth": 72.12,
+      "K": 390.36,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 3,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.067,
+      "mean_wealth": 56.3,
+      "K": 392.13,
+      "infra": 0.328
+     }
+    }
+   },
+   {
+    "tick": 12,
+    "charters": {
+     "c0": {
+      "pop": 7,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.033,
+      "mean_wealth": 97.67,
+      "K": 416.05,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 3,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": 0.071,
+      "mean_wealth": 52.73,
+      "K": 378.06,
+      "infra": 0.371
+     }
+    }
+   },
+   {
+    "tick": 13,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.101,
+      "mean_wealth": 113.46,
+      "K": 464.59,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 362.94,
+      "infra": 0.685
+     }
+    }
+   },
+   {
+    "tick": 14,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.079,
+      "mean_wealth": 147.06,
+      "K": 518.51,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 348.42,
+      "infra": 0.843
+     }
+    }
+   },
+   {
+    "tick": 15,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.064,
+      "mean_wealth": 182.28,
+      "K": 573.02,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 334.49,
+      "infra": 0.921
+     }
+    }
+   },
+   {
+    "tick": 16,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.054,
+      "mean_wealth": 221.52,
+      "K": 632.16,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 321.11,
+      "infra": 0.961
+     }
+    }
+   },
+   {
+    "tick": 17,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.045,
+      "mean_wealth": 264.58,
+      "K": 695.42,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 308.26,
+      "infra": 0.98
+     }
+    }
+   },
+   {
+    "tick": 18,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.04,
+      "mean_wealth": 311.28,
+      "K": 762.3,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 295.93,
+      "infra": 0.99
+     }
+    }
+   },
+   {
+    "tick": 19,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.037,
+      "mean_wealth": 359.77,
+      "K": 829.53,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 284.09,
+      "infra": 0.995
+     }
+    }
+   },
+   {
+    "tick": 20,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.035,
+      "mean_wealth": 410.79,
+      "K": 898.37,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 272.73,
+      "infra": 0.998
+     }
+    }
+   },
+   {
+    "tick": 21,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.033,
+      "mean_wealth": 465.87,
+      "K": 971.34,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 261.82,
+      "infra": 0.999
+     }
+    }
+   },
+   {
+    "tick": 22,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.032,
+      "mean_wealth": 523.15,
+      "K": 1045.12,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 251.35,
+      "infra": 0.999
+     }
+    }
+   },
+   {
+    "tick": 23,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.032,
+      "mean_wealth": 583.36,
+      "K": 1120.9,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 241.29,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 24,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.031,
+      "mean_wealth": 645.51,
+      "K": 1196.94,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 231.64,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 25,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.031,
+      "mean_wealth": 711.17,
+      "K": 1275.88,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 222.38,
+      "infra": 1.0
+     }
+    }
+   },
+   {
+    "tick": 26,
+    "charters": {
+     "c0": {
+      "pop": 10,
+      "owner_take": 0.3,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 2,
+      "gini": 0.031,
+      "mean_wealth": 776.01,
+      "K": 1350.28,
+      "infra": 1.0
+     },
+     "c1": {
+      "pop": 0,
+      "owner_take": 0.0,
+      "exit_toll": 0.0,
+      "rent_to_owners_frac": 0.0,
+      "basic_frac": 0.5,
+      "dividend_rate": 0.05,
+      "tax_base_revenue_frac": 1.0,
+      "tax_rate": 0.2,
+      "percap": 25.0,
+      "n_owners": 0,
+      "gini": null,
+      "mean_wealth": 0.0,
+      "K": 213.48,
+      "infra": 1.0
+     }
+    }
+   }
+  ],
+  "dollars": 0.09175,
+  "calls": 102
+ },
+ "gate": {
+  "invalid_rate": 0.0,
+  "haiku_per_call": 0.0009,
+  "sonnet_per_call": 0.002598,
+  "haiku_calls": 102,
+  "sonnet_calls": 20,
+  "spent_usd": 0.15264,
+  "projection_haiku_per_call": 0.00088,
+  "pass_invalid": true,
+  "pass_cost": true
+ }
+}

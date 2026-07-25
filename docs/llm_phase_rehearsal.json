@@ -1,0 +1,25 @@
+{
+ "report": {
+  "capture": {
+   "cells": 18,
+   "calls": 600,
+   "est_haiku_usd": 0.565
+  },
+  "retention": {
+   "cells": 21,
+   "calls": 3528,
+   "est_haiku_usd": 2.865
+  },
+  "crux": {
+   "cells": 23,
+   "calls": 1399,
+   "est_haiku_usd": 1.316
+  },
+  "turnone": {
+   "cells": 19,
+   "calls": 3864,
+   "est_haiku_usd": 3.138
+  }
+ },
+ "grand_haiku_usd": 7.88
+}
